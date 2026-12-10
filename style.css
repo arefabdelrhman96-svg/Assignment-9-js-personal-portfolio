@@ -1791,3 +1791,24 @@ body {
     transform: translateY(-4px);
   }
 }
+/* منع الحركة الأفقية */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* نقص أي عنصر يخرج عن عرض السكشن (clip مش بيعمل سكرول) */
+section,
+footer,
+.hero {
+  overflow-x: clip;
+}
+
+/* شريط الإحصائيات: بلاش 100vw على الموبايل */
+@media (max-width: 991.98px) {
+  .stats-band {
+    margin-inline: -0.75rem;
+    padding-inline: 0.75rem;
+  }
+}
